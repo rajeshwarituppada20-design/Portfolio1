@@ -1,0 +1,112 @@
+* {
+  margin:10px;
+  padding:10px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* THEMES */
+body {
+  background: lightyellow;
+  color: rgb(106, 112, 142);
+  transition: 0.4s;
+}
+
+body.light {
+  background: #f1f5f9;
+  color: #111;
+}
+
+/* NAV */
+header {
+  position: fixed;
+  width: 100%;
+  padding: 15px;
+  backdrop-filter: blur(10px);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* HERO */
+#home {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero {
+  text-align: center;
+}
+
+.profile {
+  width: 140px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4989ef;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* GLASS EFFECT */
+.glass {
+  background:#3b82f6(174, 217, 230, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  margin: 40px;
+  border-radius: 20px;
+}
+
+/* PROJECTS */
+.projects-container {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  padding: 20px;
+  background:bisque;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* CONTACT */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .projects-container {
+    flex-direction: column;
+  }
+}
